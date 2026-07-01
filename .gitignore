@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Thumbnails
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node (if any)
+node_modules/
